@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/AD/Documents/NetBeansProjects/CafeManagerv1-main/src/BLL/CategoryBLL.java</file>
+            <file>file:/C:/Users/AD/Documents/NetBeansProjects/CafeManagerv1-main/src/BLL/SupplierBLL.java</file>
+            <file>file:/C:/Users/AD/Documents/NetBeansProjects/CafeManagerv1-main/src/GUI/SuppliersForm.java</file>
+            <file>file:/C:/Users/AD/Documents/NetBeansProjects/CafeManagerv1-main/src/DAL/CategoryDAL.java</file>
+            <file>file:/C:/Users/AD/Documents/NetBeansProjects/CafeManagerv1-main/src/BLL/ProductBLL.java</file>
+            <file>file:/C:/Users/AD/Documents/NetBeansProjects/CafeManagerv1-main/src/GUI/AdminForm.java</file>
+            <file>file:/C:/Users/AD/Documents/NetBeansProjects/CafeManagerv1-main/src/GUI/UIHelpers.java</file>
+            <file>file:/C:/Users/AD/Documents/NetBeansProjects/CafeManagerv1-main/src/GUI/CategoriesProductsForm.java</file>
+            <file>file:/C:/Users/AD/Documents/NetBeansProjects/CafeManagerv1-main/src/DAL/SupplierDAL.java</file>
+            <file>file:/C:/Users/AD/Documents/NetBeansProjects/CafeManagerv1-main/src/GUI/AreasTablesForm.java</file>
+            <file>file:/C:/Users/AD/Documents/NetBeansProjects/CafeManagerv1-main/src/BLL/CafeTableBLL.java</file>
+            <file>file:/C:/Users/AD/Documents/NetBeansProjects/CafeManagerv1-main/src/DAL/CafeTableDAL.java</file>
+            <file>file:/C:/Users/AD/Documents/NetBeansProjects/CafeManagerv1-main/src/DAL/UserDAL.java</file>
+            <file>file:/C:/Users/AD/Documents/NetBeansProjects/CafeManagerv1-main/src/DTO/CategoryDTO.java</file>
+            <file>file:/C:/Users/AD/Documents/NetBeansProjects/CafeManagerv1-main/src/DTO/CafeTableDTO.java</file>
+            <file>file:/C:/Users/AD/Documents/NetBeansProjects/CafeManagerv1-main/src/DAL/ProductDAL.java</file>
+            <file>file:/C:/Users/AD/Documents/NetBeansProjects/CafeManagerv1-main/src/DTO/AreaDTO.java</file>
+            <file>file:/C:/Users/AD/Documents/NetBeansProjects/CafeManagerv1-main/src/DTO/SupplierDTO.java</file>
+        </group>
+    </open-files>
+</project-private>
